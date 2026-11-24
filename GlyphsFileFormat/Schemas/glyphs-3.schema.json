@@ -1388,6 +1388,7 @@
 					"description": "The stem of the hint."
 				},
 				"target": {
+					"description": "The target of the hint. Cap hints may store a target in version 3 and omit it starting in version 4.",
 					"oneOf": [
 						{
 							"$ref": "#/$defs/indexPath"
@@ -2970,7 +2971,7 @@
 				"$ref": "#/$defs/infoProperty"
 			},
 			"default": [],
-			"description": "The properties of the font.",
+			"description": "The properties of the font. Starting in version 4, the `familyNames` entry also stores the default family name.",
 			"glyphsCondition": {
 				"minVersion": 3
 			}

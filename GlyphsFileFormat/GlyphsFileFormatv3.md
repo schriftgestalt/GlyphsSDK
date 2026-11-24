@@ -117,7 +117,7 @@ Use the following JSON schemas to validate files.
 - <code><strong>note</strong>: string</code> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – The note about the font.
 - <code><strong>numbers</strong>: array = []</code> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – The font’s named number definitions. Each master stores the corresponding values in `numberValues`.
  See [`metricNumber`](#spec-glyphs-3-metricNumber) for items.
-- <code><strong>properties</strong>: array = []</code> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – The properties of the font.
+- <code><strong>properties</strong>: array = []</code> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – The properties of the font. Starting in version 4, the `familyNames` entry also stores the default family name.
  See [`infoProperty`](#spec-glyphs-3-infoProperty) for items.
 - <code><strong>settings</strong>: object = {}</code> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center">
     - <code><strong>disablesAutomaticAlignment</strong>: boolean = false</code> – Whether automatic alignment of components is disabled.
@@ -345,7 +345,7 @@ Use the following JSON schemas to validate files.
     - <code><strong>scale</strong>: array = [1, 1]</code> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – The scale of the hint. See [`scale`](#spec-glyphs-3-scale).
     - <code><strong>settings</strong>: object</code> – The settings of the hint.
     - <code><strong>stem</strong>: number</code> (`i32`) – The stem of the hint.
-    - <code><strong>target</strong></code> One of 2 options.
+    - <code><strong>target</strong></code> – The target of the hint. Cap hints may store a target in version 3 and omit it starting in version 4. One of 2 options.
         - Option. See [`indexPath`](#spec-glyphs-3-indexPath).
         - Option. `string` <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – The target of a ghost hint.
             - Possible values: `"up"`, `"down"`.

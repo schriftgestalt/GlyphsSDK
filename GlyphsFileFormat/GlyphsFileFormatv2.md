@@ -271,7 +271,7 @@ Use the following JSON schemas to validate files.
     - <code><strong>scale</strong>: string = "{1, 1}"</code> – The scale of the hint. Examples: `"{2, 2}"`, `"{1.2, 1.2}"`.
     - <code><strong>settings</strong>: object</code> – The settings of the hint.
     - <code><strong>stem</strong>: number</code> (`i32`) – The stem of the hint.
-    - <code><strong>target</strong>: string</code> See [`indexPath`](#spec-glyphs-1-indexPath). Examples: `"{0, 1}"`, `"{lsb}"`, `"{rsb}"`.
+    - <code><strong>target</strong>: string</code> – The target of the hint. Cap hints may store a target in version 3 and omit it starting in version 4. See [`indexPath`](#spec-glyphs-1-indexPath). Examples: `"{0, 1}"`, `"{lsb}"`, `"{rsb}"`.
     - <code><strong>type</strong>: string</code> <img alt="required" src="https://img.shields.io/badge/required-204d7e" align="center"> – The type of the hint.
         - Possible values: `"TopGhost"`, `"BottomGhost"`, `"Stem"`, `"Flex"`, `"TTStem"`, `"Align"`, `"Anchor"`, `"Interpolate"`, `"Diagonal"`, `"Delta"`, `"Tag"`, `"Corner"`, `"Cap"`, `"Brush"`, `"Segment"`, `"Auto"`, `"Unknown"`.
 - <code><strong>image</strong>: object</code><a name="spec-glyphs-1-image"></a> – (`GSImage`)

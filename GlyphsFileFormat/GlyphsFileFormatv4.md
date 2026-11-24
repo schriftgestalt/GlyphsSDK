@@ -130,7 +130,7 @@ Use the following JSON schemas to validate files.
 - <code><strong>note</strong>: string</code> – The note about the font.
 - <code><strong>numbers</strong>: array = []</code> – The font’s named number definitions. Each master stores the corresponding values in `numberValues`.
  See [`metricNumber`](#spec-glyphs-4-metricNumber) for items.
-- <code><strong>properties</strong>: array = []</code> – The properties of the font.
+- <code><strong>properties</strong>: array = []</code> – The properties of the font. Starting in version 4, the `familyNames` entry also stores the default family name.
  See [`infoProperty`](#spec-glyphs-4-infoProperty) for items.
 - <code><strong>settings</strong>: object = {}</code>
     - <code><strong>dependencies</strong>: object = {}</code> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – Maps dependency class names to dependency display names.
@@ -386,7 +386,7 @@ Use the following JSON schemas to validate files.
     - <code><strong>scale</strong>: array = [1, 1]</code> – The scale of the hint. See [`scale`](#spec-glyphs-4-scale).
     - <code><strong>settings</strong>: object</code> – The settings of the hint.
     - <code><strong>stem</strong>: number</code> (`i32`) – The stem of the hint.
-    - <code><strong>target</strong></code> See [`indexPath`](#spec-glyphs-4-indexPath).
+    - <code><strong>target</strong></code> – The target of the hint. Cap hints may store a target in version 3 and omit it starting in version 4. See [`indexPath`](#spec-glyphs-4-indexPath).
     - <code><strong>type</strong>: string</code> <img alt="required" src="https://img.shields.io/badge/required-204d7e" align="center"> <img alt="new" src="https://img.shields.io/badge/new-1c6d37" align="center"> – The type of the hint.
         - Possible values: `"TopGhost"`, `"BottomGhost"`, `"Stem"`, `"Flex"`, `"TTStem"`, `"TTShift"`, `"TTSnap"`, `"TTInterpolate"`, `"TTDiagonal"`, `"TTDelta"`, `"Tag"`, `"Corner"`, `"Cap"`, `"Brush"`, `"Segment"`, `"Head"`, `"Auto"`, `"Unknown"`.
 - <code><strong>image</strong>: object</code><a name="spec-glyphs-4-image"></a> – (`GSImage`)

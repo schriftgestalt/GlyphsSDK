@@ -1537,7 +1537,8 @@
 					"description": "The stem of the hint."
 				},
 				"target": {
-					"$ref": "#/$defs/indexPath"
+					"$ref": "#/$defs/indexPath",
+					"description": "The target of the hint. Cap hints may store a target in version 3 and omit it starting in version 4."
 				},
 				"type": {
 					"enum": [
@@ -1571,7 +1572,25 @@
 			"required": [
 				"type"
 			],
-			"glyphsType": "GSHint"
+			"glyphsType": "GSHint",
+			"allOf": [
+				{
+					"glyphsCondition": {
+						"minVersion": 4
+					},
+					"not": {
+						"properties": {
+							"type": {
+								"const": "Cap"
+							}
+						},
+						"required": [
+							"type",
+							"target"
+						]
+					}
+				}
+			]
 		},
 		"image": {
 			"type": "object",
@@ -3395,7 +3414,7 @@
 				"$ref": "#/$defs/infoProperty"
 			},
 			"default": [],
-			"description": "The properties of the font.",
+			"description": "The properties of the font. Starting in version 4, the `familyNames` entry also stores the default family name.",
 			"glyphsCondition": {
 				"minVersion": 3
 			}

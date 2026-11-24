@@ -1025,7 +1025,8 @@
 					"description": "The stem of the hint."
 				},
 				"target": {
-					"$ref": "#/$defs/indexPath"
+					"$ref": "#/$defs/indexPath",
+					"description": "The target of the hint. Cap hints may store a target in version 3 and omit it starting in version 4."
 				},
 				"type": {
 					"enum": [
